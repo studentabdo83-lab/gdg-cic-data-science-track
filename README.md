@@ -1,9 +1,6 @@
 # GDG on Campus CIC · Data Science & AI Track
 
-Hi, I'm **<your name>**, a <year / major> student at the Canadian International College.
-This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
-from Python basics to data analysis, machine learning, deep learning and LLM apps.
-
+Hi, I'm Abdelrahman Zayan, a 19-year-old CS & AI student at Capital University. This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27): from Python basics to data analysis, machine learning, deep learning and LLM apps.
 ## What's inside
 
 | Folder | What it holds |
